@@ -1,0 +1,14 @@
+C:\Users\Dell Latitude 5400\source\repos\Sistema de revisión de notas actualizado\Sistema de revisión de notas actualizado\bin\Debug\net10.0\Sistema de revisión de notas actualizado..exe
+C:\Users\Dell Latitude 5400\source\repos\Sistema de revisión de notas actualizado\Sistema de revisión de notas actualizado\bin\Debug\net10.0\Sistema de revisión de notas actualizado..deps.json
+C:\Users\Dell Latitude 5400\source\repos\Sistema de revisión de notas actualizado\Sistema de revisión de notas actualizado\bin\Debug\net10.0\Sistema de revisión de notas actualizado..runtimeconfig.json
+C:\Users\Dell Latitude 5400\source\repos\Sistema de revisión de notas actualizado\Sistema de revisión de notas actualizado\bin\Debug\net10.0\Sistema de revisión de notas actualizado..dll
+C:\Users\Dell Latitude 5400\source\repos\Sistema de revisión de notas actualizado\Sistema de revisión de notas actualizado\bin\Debug\net10.0\Sistema de revisión de notas actualizado..pdb
+C:\Users\Dell Latitude 5400\source\repos\Sistema de revisión de notas actualizado\Sistema de revisión de notas actualizado\obj\Debug\net10.0\Sistema de revisión de notas actualizado..GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell Latitude 5400\source\repos\Sistema de revisión de notas actualizado\Sistema de revisión de notas actualizado\obj\Debug\net10.0\Sistema de revisión de notas actualizado..AssemblyInfoInputs.cache
+C:\Users\Dell Latitude 5400\source\repos\Sistema de revisión de notas actualizado\Sistema de revisión de notas actualizado\obj\Debug\net10.0\Sistema de revisión de notas actualizado..AssemblyInfo.cs
+C:\Users\Dell Latitude 5400\source\repos\Sistema de revisión de notas actualizado\Sistema de revisión de notas actualizado\obj\Debug\net10.0\Sistema de revisión de notas actualizado..csproj.CoreCompileInputs.cache
+C:\Users\Dell Latitude 5400\source\repos\Sistema de revisión de notas actualizado\Sistema de revisión de notas actualizado\obj\Debug\net10.0\Sistema de revisión de notas actualizado..dll
+C:\Users\Dell Latitude 5400\source\repos\Sistema de revisión de notas actualizado\Sistema de revisión de notas actualizado\obj\Debug\net10.0\refint\Sistema de revisión de notas actualizado..dll
+C:\Users\Dell Latitude 5400\source\repos\Sistema de revisión de notas actualizado\Sistema de revisión de notas actualizado\obj\Debug\net10.0\Sistema de revisión de notas actualizado..pdb
+C:\Users\Dell Latitude 5400\source\repos\Sistema de revisión de notas actualizado\Sistema de revisión de notas actualizado\obj\Debug\net10.0\Sistema de revisión de notas actualizado..genruntimeconfig.cache
+C:\Users\Dell Latitude 5400\source\repos\Sistema de revisión de notas actualizado\Sistema de revisión de notas actualizado\obj\Debug\net10.0\ref\Sistema de revisión de notas actualizado..dll
